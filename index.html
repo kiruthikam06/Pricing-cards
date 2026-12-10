@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans | SaaS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Simple Pricing, <span>Powerful Results.</span></h1>
+        <p>Choose the perfect plan to grow your business.</p>
+    </header>
+
+    <section class="pricing-section">
+
+        <!-- Billing Toggle -->
+        <div class="billing-toggle">
+            <span id="monthly-label" class="active">Monthly</span>
+
+            <label class="switch">
+                <input type="checkbox" id="billing-toggle">
+                <span class="slider"></span>
+            </label>
+
+            <span id="yearly-label">Yearly</span>
+
+            <span class="discount">Save 20%</span>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <!-- Basic Plan -->
+            <div class="pricing-card">
+
+                <h2>Starter</h2>
+                <p class="plan-description">Perfect for beginners</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount" data-monthly="499" data-yearly="399">499</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="plan-button">Get Started</button>
+
+                <hr>
+
+                <h3>What's included</h3>
+
+                <ul class="features">
+                    <li>✔ 5 Projects</li>
+                    <li>✔ Basic Analytics</li>
+                    <li>✔ 5 GB Storage</li>
+                    <li>✔ Email Support</li>
+                    <li>✖ Advanced Features</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Popular Plan -->
+            <div class="pricing-card popular">
+
+                <div class="badge">POPULAR</div>
+
+                <h2>Professional</h2>
+                <p class="plan-description">For growing businesses</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount" data-monthly="999" data-yearly="799">999</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="plan-button">Choose Pro</button>
+
+                <hr>
+
+                <h3>What's included</h3>
+
+                <ul class="features">
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ Advanced Analytics</li>
+                    <li>✔ 50 GB Storage</li>
+                    <li>✔ Priority Support</li>
+                    <li>✔ Advanced Features</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Premium Plan -->
+            <div class="pricing-card best-value">
+
+                <div class="badge">BEST VALUE</div>
+
+                <h2>Enterprise</h2>
+                <p class="plan-description">For professional teams</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount" data-monthly="1999" data-yearly="1599">1999</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="plan-button">Go Premium</button>
+
+                <hr>
+
+                <h3>What's included</h3>
+
+                <ul class="features">
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ Premium Analytics</li>
+                    <li>✔ Unlimited Storage</li>
+                    <li>✔ 24/7 Support</li>
+                    <li>✔ All Advanced Features</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 NovaPlan. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
